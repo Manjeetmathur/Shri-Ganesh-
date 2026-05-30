@@ -17,12 +17,19 @@ export default function Hero() {
             transition={{ duration: 0.8, ease: "easeOut" }}
             className="flex flex-col justify-center z-10 text-center lg:text-left items-center lg:items-start"
           >
-            <h1 className="font-light text-5xl md:text-7xl lg:text-8xl leading-[1.1] text-primary mb-6">
-              Elevate <br/>
-              <span className="font-cursive text-secondary drop-shadow-[0_0_15px_rgba(255,42,133,0.3)]">Your Space</span>
+            <h1 className="font-light text-5xl leading-[1.1] text-primary mb-6">
+              Interior design <br/>
             </h1>
+            <div className="flex flex-col items-end w-fit mb-10 mx-auto lg:mx-0">
+              <h1 className="text-6xl md:text-7xl lg:text-8xl font-cursive text-secondary drop-shadow-[0_0_15px_rgba(255,42,133,0.3)] leading-none">
+                SRI GANESH
+              </h1>
+              <p className="text-primary/80 font-sans text-xs md:text-sm tracking-[0.3em] uppercase mt-2">
+                Interior Decor
+              </p>
+            </div>
             <p className="text-primary/70 text-lg max-w-md font-light leading-relaxed mb-10 mx-auto lg:mx-0">
-              We design bespoke residential and commercial environments that blend timeless elegance with modern functionality to tell your unique story.
+              We design beautiful homes and offices that perfectly balance style and comfort, created just for you.
             </p>
             
             <div className="flex items-center gap-4 flex-wrap justify-center lg:justify-start">
@@ -30,13 +37,11 @@ export default function Hero() {
                 View Portfolio
               </Link>
               <CallButton variant="primary" text="Call Now" />
-              <div className="w-8 h-[1px] bg-primary/30 hidden sm:block"></div>
-              <span className="text-xs font-bold tracking-widest uppercase opacity-50 hidden sm:block">Est. 2026</span>
             </div>
           </motion.div>
 
           <motion.div 
-            initial={{ opacity: 0, scale: 0.95 }}
+            initial={{ opacity: 0, scale: 0.85 }}
             animate={{ opacity: 1, scale: 1 }}
             transition={{ duration: 1, delay: 0.2 }}
             className="relative h-[60vh] lg:h-[80vh] w-full"

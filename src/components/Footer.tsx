@@ -18,7 +18,7 @@ export default function Footer() {
               </div>
             </div>
             <p className="text-primary/50 font-light leading-relaxed max-w-sm">
-              Crafting extraordinary interior spaces that elevate everyday living and inspire profound commercial success.
+              Creating beautiful interiors for homes and offices that make everyday life better.
             </p>
           </div>
           

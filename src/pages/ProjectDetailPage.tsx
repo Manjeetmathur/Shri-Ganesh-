@@ -74,7 +74,7 @@ export default function ProjectDetailPage() {
           </div>
           
           <div className="md:col-span-8 pt-8">
-            <h3 className="text-[10px] font-bold tracking-[0.2em] uppercase text-primary/40 mb-8 block border-b border-primary/10 pb-8">The Vision</h3>
+            <h3 className="text-[10px] font-bold tracking-[0.2em] uppercase text-primary/40 mb-8 block border-b border-primary/10 pb-8">Our Approach</h3>
             <p className="text-xl md:text-2xl font-light text-primary/80 leading-relaxed indent-12">
               {project.description}
             </p>
@@ -85,7 +85,7 @@ export default function ProjectDetailPage() {
       {/* Next Project Teaser (Placeholder) */}
       <div className="bg-primary/5 py-32 border-t border-primary/10 text-primary text-center">
         <span className="text-[10px] font-bold tracking-[0.2em] uppercase text-secondary mb-4 block">Ready to start?</span>
-        <h2 className="font-serif text-4xl md:text-6xl mb-12">Elevate Your Next Space</h2>
+        <h2 className="font-serif text-4xl md:text-6xl mb-12">Let's Design Your Space</h2>
         <div className="flex justify-center gap-4 flex-wrap">
           <CallButton variant="secondary" text="Call Us Directly" className="px-8 py-4" />
         </div>

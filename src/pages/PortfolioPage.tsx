@@ -19,7 +19,7 @@ export default function PortfolioPage() {
             transition={{ delay: 0.2 }}
             className="text-primary/70 max-w-2xl mx-auto text-lg font-light leading-relaxed"
           >
-            Explore our curated collection of luxury residential and commercial interior design projects.
+            Take a look at our best home and office interior design work.
           </motion.p>
         </div>
       </div>

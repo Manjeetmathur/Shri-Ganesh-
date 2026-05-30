@@ -16,10 +16,10 @@ export default function AboutPage() {
               <span className="font-cursive text-secondary drop-shadow-[0_0_15px_rgba(255,42,133,0.3)]">Sri Ganesh</span>
             </h1>
             <p className="text-primary/70 text-lg font-light leading-relaxed mb-8">
-              Founded with a vision to redefine interiors, Sri Ganesh Interior Décore is a premier design firm specializing in bespoke residential and commercial environments.
+              Sri Ganesh Interior Décore is a leading interior design firm. We specialize in creating beautiful homes and inspiring offices that match your needs perfectly.
             </p>
             <p className="text-primary/70 text-lg font-light leading-relaxed mb-8">
-              We believe that every space has a story to tell. Our process involves a deep understanding of our clients' lifestyles, ensuring that each project is a unique reflection of their identity.
+              We believe your home should reflect who you are. We work closely with you to understand your lifestyle and create spaces you will truly love and enjoy.
             </p>
             <div className="grid grid-cols-2 gap-8 pt-8 border-t border-primary/10">
               <div>

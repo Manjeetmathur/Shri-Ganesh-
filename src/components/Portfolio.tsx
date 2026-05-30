@@ -74,16 +74,17 @@ function ProjectCard({ project, index }: { project: any, index: number }) {
 
 export default function Portfolio() {
   return (
-    <section id="portfolio" className="py-24 bg-stone">
+    <section id="portfolio" className="py-12 bg-stone">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
-        <div className="text-center mb-16">
-          <span className="text-[10px] font-bold tracking-[0.2em] uppercase text-secondary mb-4 block">Elegance in Motion</span>
-          <h2 className="font-serif text-4xl md:text-5xl text-primary">Featured Projects</h2>
+        <div className="text-center mb-10">
+          <h2 className="font-serif text-4xl md:text-5xl text-primary mb-4">Our Works</h2>
+          <span className="text-[10px] font-bold tracking-[0.2em] uppercase text-secondary  block">Experience Speaks</span>
+          
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8 lg:gap-8 grid-flow-row-dense">
-          {projects.map((project, index) => (
+          {projects.slice(0.4).map((project, index) => (
             <ProjectCard key={project.id} project={project} index={index} />
           ))}
         </div>

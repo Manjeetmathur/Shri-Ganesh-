@@ -19,7 +19,7 @@ export default function ServicesPage() {
             transition={{ delay: 0.2 }}
             className="text-primary/70 max-w-2xl mx-auto text-lg font-light leading-relaxed"
           >
-            Comprehensive interior design solutions crafted to elevate your living and working environments.
+            Complete interior design services to make your home and office look amazing and feel comfortable.
           </motion.p>
         </div>
       </div>
