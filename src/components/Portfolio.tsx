@@ -35,11 +35,10 @@ function ProjectCard({ project, index }: { project: any, index: number }) {
       animate={{ opacity: 1, scale: 1 }}
       exit={{ opacity: 0, scale: 0.95 }}
       transition={{ duration: 0.8, ease: [0.16, 1, 0.3, 1] }}
-      className={`group relative overflow-hidden bg-obsidian border border-white/5 rounded-2xl cursor-pointer shadow-xl ${
-        index < 4 && project.size === 'wide'
-          ? 'md:col-span-2 aspect-video md:aspect-[21/9]'
+      className={`group relative overflow-hidden bg-obsidian border border-white/5 rounded-2xl cursor-pointer shadow-xl ${index < 4 && project.size === 'wide'
+          ? 'md:col-span-2 aspect-[6/5] md:aspect-[21/9]'
           : 'aspect-[4/5] md:aspect-square lg:aspect-[4/5]'
-      }`}
+        }`}
     >
       {/* Background Video */}
       <video
@@ -117,12 +116,12 @@ export default function Portfolio({ isPage = false }: PortfolioProps) {
 
   return (
     <section id="portfolio" className="py-20 bg-obsidian relative">
-      
+
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
 
         {/* Section Header */}
-        <div className="flex flex-col items-center text-center mb-16">
+        <div className="flex flex-col items-center text-center mb-6">
           <span className="text-[10px] font-bold tracking-[0.3em] uppercase text-secondary mb-3 block">
             Experience Speaks
           </span>
@@ -131,7 +130,7 @@ export default function Portfolio({ isPage = false }: PortfolioProps) {
           </h2>
 
           {/* Animated Category Pills */}
-          <div className="flex flex-wrap justify-center gap-2 p-1.5 bg-white/5 border border-white/5 backdrop-blur-lg rounded-full max-w-lg mb-4">
+          <div className="flex flex-wrap justify-center gap-2 p-1.5 bg-white/5 border border-white/5 backdrop-blur-lg rounded-full max-w-lg">
             {categories.map((category) => {
               const isActive = activeTab === category;
               return (
@@ -172,7 +171,7 @@ export default function Portfolio({ isPage = false }: PortfolioProps) {
 
         {/* Footer View Link (For Home page display) */}
         {!isPage && (
-          <div className="mt-20 text-center">
+          <div className="mt-10 text-center">
             <Link to="/portfolio" className="inline-block px-10 py-4 border border-white/20 text-primary text-[10px] font-bold tracking-[0.25em] uppercase hover:bg-primary hover:text-obsidian hover:border-primary transition-all duration-300 shadow-md">
               View Full Portfolio
             </Link>

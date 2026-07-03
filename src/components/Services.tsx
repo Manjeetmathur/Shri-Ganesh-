@@ -21,7 +21,7 @@ const services = [
 
 export default function Services() {
   return (
-    <section id="services" className="py-28 bg-obsidian/45 border-y border-white/5 text-primary relative overflow-hidden">
+    <section id="services" className="py-10 md:py-16 bg-obsidian/45 border-y border-white/5 text-primary relative overflow-hidden">
       {/* Soft section ambient background glows */}
       <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[35rem] h-[35rem] bg-secondary/5 rounded-full filter blur-[120px] pointer-events-none -z-10" />
 

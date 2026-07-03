@@ -37,19 +37,16 @@ export default function Hero() {
               </h1>
             </div>
 
-
-
-
             <p className="text-primary/60 text-base md:text-lg max-w-md font-light leading-relaxed mb-10 mx-auto lg:mx-0">
               We design beautiful homes and offices that perfectly balance style, warmth, and comfort—created uniquely for your life.
             </p>
 
-            <div className="flex items-center gap-6 flex-wrap justify-center lg:justify-start">
+            <div className="flex items-center gap-6 flex-wrap justify-center lg:justify-start mb-5">
               <Link to="/portfolio" className="group relative px-8 py-3.5 border border-white/20 text-primary text-[10px] font-bold tracking-[0.2em] uppercase overflow-hidden transition-all duration-300">
                 <span className="absolute inset-0 w-0 bg-secondary transition-all duration-300 ease-out group-hover:w-full -z-10" />
                 <span className="relative z-10 group-hover:text-primary transition-colors">Explore Works</span>
               </Link>
-              <CallButton variant="secondary" text="Consult Now" className="py-3.5 px-8 text-[10px] shadow-[0_4px_25px_rgba(255,42,133,0.2)] hover:shadow-[0_4px_30px_rgba(255,42,133,0.4)]" />
+              <CallButton variant="secondary" text="Consult Now" className="py-3.5 px-8 text-[10px] shadow-[0_4px_25px_rgba(255,42,133,0.2)] hover:shadow-[0_4px_30px_rgba(255,42,133,0.4)] " />
             </div>
           </motion.div>
 

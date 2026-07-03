@@ -55,7 +55,7 @@ export default function BeforeAfterSlider() {
   };
 
   return (
-    <section className="py-24 bg-obsidian relative overflow-hidden border-y border-white/5">
+    <section className="pb-14 bg-obsidian relative overflow-hidden border-y border-white/5">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
         {/* Header */}
@@ -74,7 +74,7 @@ export default function BeforeAfterSlider() {
         {/* Slider Box */}
         <div 
           ref={containerRef}
-          className="relative aspect-video max-w-5xl mx-auto rounded-3xl overflow-hidden border border-white/10 shadow-[0_20px_50px_rgba(0,0,0,0.6)] select-none cursor-ew-resize"
+          className="relative h-[400px] md:aspect-video max-w-5xl mx-auto rounded-3xl overflow-hidden border border-white/10 shadow-[0_20px_50px_rgba(0,0,0,0.6)] select-none cursor-ew-resize"
         >
           {/* Before Image (Background) */}
           <div className="absolute inset-0 w-full h-full">
@@ -84,8 +84,9 @@ export default function BeforeAfterSlider() {
               className="w-full h-full object-cover"
               draggable="false"
             />
-            <span className="absolute bottom-6 left-6 px-4 py-2 bg-obsidian/70 backdrop-blur-md border border-white/10 rounded-full text-[10px] font-bold tracking-widest uppercase text-white shadow-md z-10">
-              Before Renovation
+            <span className="absolute bottom-4 sm:bottom-6 left-4 sm:left-6 px-3 sm:px-4 py-1.5 sm:py-2 bg-obsidian/70 backdrop-blur-md border border-white/10 rounded-full text-[8px] sm:text-[10px] font-bold tracking-widest uppercase text-white shadow-md z-10">
+              <span className="sm:hidden">Before</span>
+              <span className="hidden sm:inline">Before Renovation</span>
             </span>
           </div>
 
@@ -100,8 +101,9 @@ export default function BeforeAfterSlider() {
               className="w-full h-full object-cover"
               draggable="false"
             />
-            <span className="absolute bottom-6 right-6 px-4 py-2 bg-secondary/80 backdrop-blur-md border border-secondary/20 rounded-full text-[10px] font-bold tracking-widest uppercase text-primary shadow-lg shadow-secondary/20 z-10">
-              After Transformation
+            <span className="absolute bottom-4 sm:bottom-6 right-4 sm:right-6 px-3 sm:px-4 py-1.5 sm:py-2 bg-secondary/80 backdrop-blur-md border border-secondary/20 rounded-full text-[8px] sm:text-[10px] font-bold tracking-widest uppercase text-primary shadow-lg shadow-secondary/20 z-10">
+              <span className="sm:hidden">After</span>
+              <span className="hidden sm:inline">After Transformation</span>
             </span>
           </div>
 
