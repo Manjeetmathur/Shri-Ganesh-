@@ -42,5 +42,27 @@ export const projects = [
     client: 'Zenith Holdings',
     location: 'Aspen, CO',
     year: '2026'
+  },
+  {
+    id: 5,
+    title: 'Elysian Penthouse',
+    category: 'Luxury Residential',
+    video: 'https://media.istockphoto.com/id/1409298953/video/modern-living-room-with-fireplace.mp4?s=mp4-640x640-is&k=20&c=P38q3_W1wW6a0mN62Z0lBvD5x6y7vL9a3Z2n5v6w8eE=',
+    size: 'classic',
+    description: 'A contemporary high-rise apartment redesign focusing on open space styling, high-contrast black steel trims, and curated mid-century modern furnishings.',
+    client: 'The Elysian Group',
+    location: 'Chicago, IL',
+    year: '2024'
+  },
+  {
+    id: 6,
+    title: 'Apex Business Hub',
+    category: 'Corporate Office',
+    video: 'https://media.istockphoto.com/id/1458215577/video/modern-empty-office-interior-with-panoramic-windows.mp4?s=mp4-640x640-is&k=20&c=L_qg0JqYl7HhB3v5XpX3Z5eG9_a6tXmD_5n_h9F_o34=',
+    size: 'wide',
+    description: 'A futuristic co-working space featuring modular desk arrays, glass privacy partitions, acoustically insulated phone booths, and vibrant highlight colors.',
+    client: 'Apex co-work',
+    location: 'Seattle, WA',
+    year: '2025'
   }
 ];

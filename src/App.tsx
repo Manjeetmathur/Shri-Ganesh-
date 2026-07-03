@@ -12,12 +12,14 @@ import PortfolioPage from './pages/PortfolioPage';
 import AboutPage from './pages/AboutPage';
 import ProjectDetailPage from './pages/ProjectDetailPage';
 import ScrollToTop from './components/ScrollToTop';
+import FloatingContactWidget from './components/FloatingContactWidget';
 
 export default function App() {
   return (
     <Router>
       <ScrollToTop />
-      <div className="min-h-screen bg-stone flex flex-col">
+      <FloatingContactWidget />
+      <div className="min-h-screen bg-obsidian flex flex-col">
         <Navbar />
         <main className="flex-grow">
           <Routes>
